@@ -1,0 +1,9 @@
+.venv/
+venv/
+.venv-deploy/
+__pycache__/
+data/cache/
+data/raw/
+*.ipynb_checkpoints
+.DS_Store
+f1-lap-predictor/
