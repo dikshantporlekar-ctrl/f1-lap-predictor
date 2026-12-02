@@ -78,3 +78,16 @@ st.caption(
     "Estimates for green-flag laps. Ignores traffic, weather changes, safety cars, "
     "and strategy decisions. Sector times and speed trap are excluded to avoid data leakage."
 )
+
+st.divider()
+st.subheader("What the data shows")
+st.image(
+    "notebooks/degradation.png",
+    caption="Average lap time by tyre age, 2024 and 2025 races (green-flag laps)",
+)
+
+c1, c2, c3 = st.columns(3)
+c1.metric("Best model", "Linear Regression")
+c2.metric("Mean error (MAE)", "1.84 s")
+c3.metric("R²", "0.91")
+st.caption("Compared against Ridge, Hist Gradient Boosting, and Random Forest using race-level cross-validation.")
